@@ -1,0 +1,33 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+font-family: "Roboto", sans-serif;
+overflow-x: hidden;  
+}
+p{
+font-size: 18px;
+}
+h1{
+font-size: 45px;
+}
+h2{
+font-size: 34px;
+}
+ul{
+list-style-type: none;
+}
+a{
+color: unset;
+text-decoration: none;
+}
+.container{
+    margin: 0 auto;
+    padding: 0 10px ;
+    max-width: 970px ;
+}

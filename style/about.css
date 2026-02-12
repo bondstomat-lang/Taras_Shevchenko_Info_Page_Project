@@ -1,0 +1,25 @@
+.about{
+    padding:57px 0 98px;
+    font-size: 18px;
+    text-align: center;
+    background-color: #F6F6F6;
+}
+.about-h2{
+    margin-bottom: 42px;
+    font-size: 34px;
+}
+.wrapper{
+    max-width:780px ;
+    margin: 0 auto;
+}
+.about-p1{
+    margin-bottom: 11px;
+
+}
+.about-hr{
+    margin:15px 0 17px;
+}
+.about-p2{
+    text-align: justify;
+}
+

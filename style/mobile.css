@@ -1,0 +1,49 @@
+.mobile {
+position: fixed;
+inset: 0;
+translate: 100% 0;
+width: 100%;
+background-color: white;
+transition: 0.33s;
+}
+input{
+    display: none;
+}
+input:checked + .mobile{
+translate: 0;
+}
+.cross{
+position: absolute;
+top: 38px;
+right: 30px;
+width: 22px;
+height: 22px;
+}
+.burger{
+position: absolute;
+top: 38px;
+right: 30px;
+width: 33px;
+height: 19px;
+display: none;
+}
+.list-mobile{
+display: flex;
+gap: 50px;
+flex-direction: column;
+padding:66px 0 0 26px ;
+}
+.list-mobile-el {
+font-size: 34px;
+color: #828282;
+width: fit-content;
+font-weight: 700;
+}
+.list-mobile-el:hover{
+color: #090909;
+}
+@media (max-width:480px){
+.burger{
+    display: block;
+}
+}

@@ -1,0 +1,22 @@
+.history{
+    padding:48px 0 78px;
+    font-size: 18px;
+    text-align: center;
+}
+.history-img{
+    margin: 72px 0 30px;
+    width: 100%;
+    height: 479px;
+    object-fit: cover;
+}
+@media (max-width: 480px){
+    .history{
+        font-size: 14px;
+        padding: 64px 0 79px;
+    }
+    .history-img{
+        margin: 59px 0 33px;
+    }
+
+}
+
